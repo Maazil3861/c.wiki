@@ -17,9 +17,11 @@ Character|Meaning | Character|Meaning |
  =|equal to sign      |_        | underscore
  (|left parenthesis   |)        |right parenthesis
  {|left braces        |}        | right braces  
- [|left bracket       |]      |right bracket
+ [|left bracket       |]        |right bracket
 , |comma              |.        | period
- *|asterisk           |%        |percent sign
- \ |Backward slash    |/        | Backward slash
- <|less than sign     |>        | greater than sign
- =|equal to sign      |_        | underscore 
+' | single quotes     | "       | double quotes
+: |colon              |;        | Semicolon
+& | ampersand         |         | vertical bar 
+@ | at the rate       |^        | caret sign
+$ | dollar sign       |#        | hash sign  
+`- `| tilde sign      |`        |back quotation mark
