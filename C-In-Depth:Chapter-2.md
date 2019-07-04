@@ -25,3 +25,20 @@ Character|Meaning | Character|Meaning |
 @ | at the rate       |^        | caret sign
 $ | dollar sign       |#        | hash sign  
 `- `| tilde sign      |`        |back quotation mark
+
+* Execution Characters/Escape Sequences       
+
+Escape Sequences|Name                  | Description 
+----------------|----------------------|------------------------------------------------------------------
+\'              |Single quote          |Output the single quote (') character.
+\"              |double quote          | Output the double quote (") character.
+\?              |question mark         | Output the question mark (?) character.
+\\              |backslash             |Output the backslash (\) character.
+\a              |alert or bell         | Cause an audible (bell) or visual alert.
+\b              |backspace             |Move the cursor back one position on the current line.
+\f              |new page or form feed | Move the cursor to the start of the next logical page.
+\n              |newline               |Move the cursor to the beginning of the next line.
+\r              |carriage return       | Move the cursor to the beginning of the current line.
+\t              |horizontal tab        | Move the cursor to the next horizontal tab position.
+\v              |vertical tab          |Move the cursor to the next vertical tab position.
+
