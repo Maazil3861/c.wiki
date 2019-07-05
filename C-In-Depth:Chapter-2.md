@@ -23,7 +23,7 @@ Character|Meaning | Character|Meaning |
 : |colon              |;        | Semicolon
 & | ampersand         |         | vertical bar 
 @ | at the rate       |^        | caret sign
-$ | dollar sign       |#        | hash sign  
+$ | dollar sign       |  
 `- `| tilde sign      |`        |back quotation mark
 
 * Execution Characters/Escape Sequences       
