@@ -5,7 +5,7 @@ a,b,c.....z
 * Digits  
 0,1,2,3,4,5,6,7,8,9.    
 * Special characters      
-  
+Note: $  dollar sign   is use for variable. [program here](https://github.com/Maazil3861/c/blob/master/Special%20character/dollar_sign.c)   
 
   
 Character|Meaning | Character|Meaning |   
@@ -23,11 +23,14 @@ Character|Meaning | Character|Meaning |
 : |colon              |;        | Semicolon
 & | ampersand         |         | vertical bar 
 @ | at the rate       |^        | caret sign
-$ | dollar sign       |  
-`- `| tilde sign      |`        |back quotation mark
+`- `| tilde sign      | #       | Hash
+`   |back quotation mark|    | 
 
-* Execution Characters/Escape Sequences       
-
+* Execution Characters/Escape Sequences   
+Note: If you use to print special character for output such as double quotation with the string then problem occur 
+because the printf() use double quotation for output of string there for the escape sequence use to print double quotation for print double quotation in string. [program here](https://github.com/Maazil3861/c/blob/master/Escape_sequence/Double_Quote.c)   
+ 
+ 
 Escape Sequences|Name                  | Description 
 ----------------|----------------------|------------------------------------------------------------------
 \'              |Single quote          |Output the single quote (') character.
