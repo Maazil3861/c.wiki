@@ -5,7 +5,7 @@ Solution. 153 is Armstrong number or not.
 Step 1 :  
 3 = 153 % 10  
 27 = 3 * 3 * 3 
-27 = 0 + 27 
+27 = 0 + 27      
 15 = 153 / 10  
 
 step 2 :   
