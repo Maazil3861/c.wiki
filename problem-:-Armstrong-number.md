@@ -22,5 +22,21 @@ step 3 :
 
 <h3> logic  
    
-int 
+int isArmstrong (int no){   
+   
+int r,power,s;   
+power = 0;  
+s = 0; 
+copy=no        
+      
+while(no>0){  
+r = no % 10   
+power = r * r * r 
+s = s + power   
+no = no / 10  
+}  
+
+if(copy==s) return 0;  
+return 1;  
+}
 
