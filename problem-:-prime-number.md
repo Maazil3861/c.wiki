@@ -1,0 +1,1 @@
+<h3> definition prime number is number which is greater then 1 whose only factors are 1 and itself. for example 2,3,5,7,11,13 etc
