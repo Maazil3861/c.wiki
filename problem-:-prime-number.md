@@ -10,5 +10,13 @@ Solution . To find number 7 is prime or not.
 0 = 7 % 7       
   
 The result is 1 and 7 mod is equal to 0 and other number mod operation is non-zero.    
-There for number 7 is prime number.   
-
+There for number 7 is prime number.      
+  But in the program one variable flag=1 and check if(number % i )== 0 . if its equal to zero means it is not prime.Because prime number itself and 1 is mod by zero.        
+flag = 1    
+for(i = 2; i < number ; i++ ){   
+if((number % i ) == 0)
+flag = 0   }  
+if(flag=1)  
+printf("number is prime")   
+else  
+printf("number is not prime")
